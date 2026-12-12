@@ -81,7 +81,7 @@ import {
   RiGooglePlayLine,
   RiRestartLine,
 } from "react-icons/ri";
-import AdsterraMobileBanner from "../../ads/AdsterraMobileBanner";
+// import AdsterraMobileBanner from "../../ads/AdsterraMobileBanner";
 
 const SOCIAL_ICONS: Record<
   string,
@@ -1059,7 +1059,7 @@ export default function QRCodeGenerator() {
               Reset to Defaults
             </Button>
 
-            <AdsterraMobileBanner />
+            {/* <AdsterraMobileBanner /> */}
           </div>
         </div>
 

@@ -33,7 +33,7 @@ import {
 } from "@/utils/text";
 import type { SpellcheckMatch } from "@/lib/spellcheck";
 import { convertUnicode } from "@/utils/unicode";
-import AdsterraBanner from "./ads/AdsterraBanner";
+// import AdsterraBanner from "./ads/AdsterraBanner";
 
 type FormatAction =
   | "uppercase"
@@ -939,7 +939,7 @@ export default function TextFormatter() {
         </div>
       </CardFooter>
 
-      <AdsterraBanner />
+      {/* <AdsterraBanner /> */}
     </Card>
   );
 }
