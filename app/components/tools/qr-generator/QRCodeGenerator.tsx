@@ -81,7 +81,6 @@ import {
   RiGooglePlayLine,
   RiRestartLine,
 } from "react-icons/ri";
-// import AdsterraMobileBanner from "../../ads/AdsterraMobileBanner";
 
 const SOCIAL_ICONS: Record<
   string,
@@ -1058,8 +1057,6 @@ export default function QRCodeGenerator() {
               <RotateCcw className="size-3.5" />
               Reset to Defaults
             </Button>
-
-            {/* <AdsterraMobileBanner /> */}
           </div>
         </div>
 
